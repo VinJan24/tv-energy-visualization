@@ -1,0 +1,88 @@
+/* Base styles for the page */
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    margin: 0;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: #d45f2a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #333;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+section p {
+    color: #666;
+    line-height: 1.6;
+}
+
+footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+    font-size: 12px;
+    color: #888;
+}
+
+footer a {
+    color: #d45f2a;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Button styles */
+button {
+    background-color: #f0f0f0;
+    border: 2px solid #ccc;
+    padding: 8px 16px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #e0e0e0;
+}
+
+button.active {
+    background-color: #d45f2a;
+    color: white;
+    border-color: #d45f2a;
+}
+
+#filters_screen {
+    margin: 20px 0;
+}
+
+#filters_size {
+    margin: 20px 0;
+    padding-top: 10px;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analyzing TV Power Usage Across Different Screen Types and Sizes</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/visualisations.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>TV Power Usage: Screen Type and Size Analysis</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Energy Consumption for Various TV Types and Sizes</h2>
+            <p>LED TVs dominate the Australian market, but their energy consumption varies significantly based on screen size and technology.</p>
+
+            <!-- Filter for screen type -->
+            <div id="filters_screen"></div>
+
+            <!-- Filter for screen size -->
+            <div id="filters_size"></div>
+
+            <!-- Chart for energy consumption data -->
+            <div id="chart"></div>
+
+            <footer>
+                <p><a href="https://data.gov.au/data/dataset/5587604-4791-4d23-cf9d-e79e74a6cea4">Energy Rating Data for household appliances - Televisions</a></p>
+                <p>Downloaded Jan 2025</p>
+            </footer>
+        </section>
+    </main>
+
+    <script src="js/shared-constants.js"></script>
+    <script src="js/load-data.js"></script>
+    <script src="js/histogram.js"></script>
+    <script src="js/interactions.js"></script>
+</body>
+</html>

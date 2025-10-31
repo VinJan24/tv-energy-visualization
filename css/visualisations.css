@@ -1,0 +1,52 @@
+/* Responsive container of the svg element */
+.responsive-svg-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+@media screen and (max-width: 599px) {
+    .responsive-svg-container {
+        margin-bottom: 20px;
+    }
+}
+
+/* SVG styling */
+svg {
+    display: block;
+}
+
+/* Chart styling */
+.chart-title {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    fill: #5a3e2b; /* Dark brown */
+}
+
+/* Axis styling */
+.axis text {
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+}
+
+.axis line,
+.axis path {
+    stroke: #ccc;
+}
+
+/* Axis labels */
+.axis-label {
+    font-family: 'Roboto', sans-serif;
+    font-size: 13px;
+    fill: #333;
+}
+
+/* Histogram bars */
+rect {
+    transition: fill 0.3s ease;
+}
+
+rect:hover {
+    opacity: 0.8;
+}
